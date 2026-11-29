@@ -1,0 +1,6 @@
+; Filename: WLDCHAT_LIB.DEF
+LIBRARY WLDCHAT.DLL
+; *** Visual Studio 2022 EXPORT ALIASES ONLY ***
+; Chat Lounge by Wilderland Software - Copyright (c) 2026 Elwynor Technologies
+EXPORTS
+    init__wldchat=_init__wldchat	@1
