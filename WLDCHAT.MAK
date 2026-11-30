@@ -16,8 +16,14 @@ DLLLIB =            \
      wgserver.lib   \
      galgsbl.lib
 
+!if $(OS) == WG2
+DLLLIB = $(DLLLIB) $(BORLAND)\lib\mathh.lib ${DOSEXT}\bc4\lib\phapi.lib
+MATHDLL = $(DOSEXT)\bc4\lib\fpdmy
+DEFILE = $(WGLIBDIR)\mathdef.def
+!endif
+
 OBJFILES = \
-     wldchat.obj 
+     ${TEMPDIR}\wldchat.obj 
 
 start:              \
      $(GCBUILD)     \
@@ -29,7 +35,7 @@ wldchat.dll:         \
      $(DEFILE)      \
      $(VIRFILES)
      $(LINK) $(LIBCMD) @&&|
-$(PRODLL) $(OBJFILES)
+$(PRODLL) ${MATHDLL} $(OBJFILES)
 $(RUNDIR)\$&
 $(RUNDIR)\$&
 $(DLLLIB) $(LINKDLL)

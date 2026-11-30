@@ -64,8 +64,14 @@
  project name and choose build! When ready to build for "release", ensure you
  are building for release.
 
+ This module also supports cross-compilation to the DOS-based Worldgroup 2
+ platform using Borland C/C++ 4.52 for DOS. Use the mkv2p.bat file in the
+ dev kit to do this: mkv2p WLDCHAT.
+
 ## PACKING UP
 
  The DIST folder includes all of the items that should be packaged up in a 
  WLDCHAT.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
  folder, it "installs" the module.
+
+ The GALV3.DLL should not be included unless you're packaging for WG2 DOS.
