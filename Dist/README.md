@@ -47,8 +47,7 @@
  
 ## LICENSE
 
- This project is licensed under the AGPL v3. Additional terms apply to 
- contributions and derivative projects. Please see the LICENSE file for 
+ This project is licensed under the AGPL v3. Please see the LICENSE file for 
  more details.
 
 ## CONTRIBUTING
