@@ -9,7 +9,7 @@ LEVEL3 {Wilderland Software: Chat Lounge}
 
 CHTKEY {} S 15 Key required to Chat
 
-LEVEL6 {Wilderland Softwares: Chat Lounge}
+LEVEL6 {Wilderland Software: Chat Lounge}
 
 
 CHTMS1 {
